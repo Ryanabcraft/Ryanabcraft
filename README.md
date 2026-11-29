@@ -1,61 +1,44 @@
 <div align="center">
 
-<img src="https://github.com/Ryanabcraft.png?size=200" width="130" alt="Ryan" />
-
-### Olá, eu sou o Ryan 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&height=45&lines=Dev+tools+%26+agentes+de+IA;Automa%C3%A7%C3%A3o+%C2%B7+MCP+%C2%B7+integra%C3%A7%C3%B5es;TypeScript+%C2%B7+Python+%C2%B7+Go" alt="Dev tools, agentes de IA, automação, MCP, integrações, TypeScript · Python · Go" />
-
-[![GitHub](https://img.shields.io/badge/Ryanabcraft-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ryanabcraft)
-[![Repositórios](https://img.shields.io/badge/Reposit%C3%B3rios-65E6A7?style=for-the-badge&logo=git&logoColor=090A10)](https://github.com/Ryanabcraft?tab=repositories)
-![Visitas](https://komarev.com/ghpvc/?username=Ryanabcraft&color=7C3AED&style=for-the-badge&label=visitas)
+<img src="https://raw.githubusercontent.com/Ryanabcraft/Ryanabcraft/main/assets/header.svg" width="880" alt="Ryan — Ryanabcraft. Dev tools, agentes de IA e automação." />
 
 </div>
 
-## 💫 Sobre mim
+## O que eu faço
 
-- 🧠 Explorando **agentes de IA** na prática: pontes entre modelos e ferramentas reais (`qoder-claude`, `human-code-mcp`, `zeroreal`).
-- 🛠️ Escrevo em **TypeScript, Python e Go**, com foco em tooling, automação e DevEx.
-- ✍️ Gosto do lado chato e decisivo: instalação em uma linha, build reproduzível, API documentada, release publicada.
-- 🌎 Brasil.
+Ferramentas de desenvolvimento, agentes de IA e automação — o mesmo escopo descrito no repositório deste perfil e nos projetos públicos.
 
-## 📦 Projetos
+- **Agentes em outros lugares:** Claude Code sobre modelos do Qoder, OpenCode no Android/Termux e no Desktop, DeepSeek Harness em janela nativa no Windows.
+- **Entrega prática:** instaladores de uma linha, pacote Windows x64 e atualizações automáticas.
+- **Execução e medição:** ajustes de frame-time e VRAM para executar um binário de Xbox no Windows.
 
-| Projeto | O que faz |
-| --- | --- |
-| **[qoder-claude](https://github.com/Ryanabcraft/qoder-claude)** <br>`JavaScript` | Roda o Claude Code nos modelos do Qoder: bridge local compatível com a API da Anthropic, transporte WASM, contexto de 1M, failover entre contas e dashboard ao vivo. |
-| **[human-code-mcp](https://github.com/Ryanabcraft/human-code-mcp)** <br>`TypeScript` | Servidor MCP que dá a agentes como OpenCode, Claude Code e Codex o controle do VS Code real — abrir, digitar, executar e corrigir, tudo visível na tela. |
-| **[zeroreal](https://github.com/Ryanabcraft/zeroreal)** <br>`JavaScript` | Usa ChatGPT, DeepSeek, Gemini e outras IAs da web como agentes do executor Real. Sem API key, sem terminal. |
-| **[deepseek-web-proxy](https://github.com/Ryanabcraft/deepseek-web-proxy)** <br>`Python` | Proxy local compatível com a API da OpenAI para o DeepSeek Web, via ponte no navegador e userscript Tampermonkey. |
-| **[deepseek-harness-pc](https://github.com/Ryanabcraft/deepseek-harness-pc)** <br>`Go` | App nativo para Windows do DeepSeek Harness: janela WebView2, ícone próprio e instalador de uma linha. |
-| **[opencode-for-celular](https://github.com/Ryanabcraft/opencode-for-celular)** <br>`Shell` | OpenCode rodando nativamente no Android/Termux (arm64), instalado com um comando. |
+## Projetos
 
-## 🧰 Stack
+### Agentes e bridges
 
-<div align="center">
+- **[qoder-claude](https://github.com/Ryanabcraft/qoder-claude)** `JavaScript · TypeScript` — Claude Code nos modelos do Qoder: bridge local compatível com a API da Anthropic, transporte WASM, contexto de 1M, failover entre contas e dashboard ao vivo.
+- **[opencode-for-celular](https://github.com/Ryanabcraft/opencode-for-celular)** `Shell` — OpenCode rodando nativamente no Android/Termux (arm64), instalado com um comando.
+- **[deepseek-harness-pc](https://github.com/Ryanabcraft/deepseek-harness-pc)** `Go` — app nativo para Windows do DeepSeek Harness: janela WebView2, ícone próprio e instalador de uma linha.
+- **[YumiCode](https://github.com/Ryanabcraft/YumiCode)** — OpenCode Desktop com bypass WARP embutido, instalador Windows x64 e atualizações automáticas.
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,go,bash,nodejs,git,github,vscode,linux&theme=dark" alt="TypeScript, JavaScript, Python, Go, Bash, Node.js, Git, GitHub, VS Code, Linux" />
+### Performance e baixo nível
 
-</div>
+- **[scarlett-victory-bench](https://github.com/Ryanabcraft/scarlett-victory-bench)** `Rust` — fork do DexNom/VIctory com medições de frame-time para o executável de Xbox de GTA VI no Windows (camada D3D12), fetch fora do caminho crítico e split por estágio.
+- **[victory-lite-enhanced](https://github.com/Ryanabcraft/victory-lite-enhanced)** `Rust` — VIctory-NVIDIA-Lite enhanced: DS4 e mouse/teclado nativos, FSR 3 e otimizações de CPU/VRAM para PCs NVIDIA de 8 GB.
 
-## 📊 Números
+### Lua e Roblox
 
-<div align="center">
+- **[rex-deob](https://github.com/Ryanabcraft/rex-deob)** `Lua · Luau` — pipeline de desofuscação Lua/Luau para scripts Roblox: bot no Discord + CLI.
+- **[AxiomUI](https://github.com/Ryanabcraft/AxiomUI)** `Lua` — UI para scripts Roblox.
 
-<img width="700" alt="Resumo do perfil: commits, PRs, issues e estrelas" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ryanabcraft&theme=midnight_purple" />
+## Linguagens nos repositórios públicos
 
-<img height="170" alt="Commits por hora do dia" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ryanabcraft&utcOffset=-3&theme=midnight_purple" />
-
-<br />
-
-<img width="100%" alt="Snake comendo as contribuições" src="https://raw.githubusercontent.com/Ryanabcraft/Ryanabcraft/output/snake.svg" />
-
-</div>
+`Rust` · `JavaScript` · `TypeScript` · `Lua` · `Luau` · `Python` · `Go` · `Shell`
 
 ---
 
 <div align="center">
 
-<sub><b>Construindo em público desde 2025.</b> · <a href="https://github.com/Ryanabcraft?tab=repositories">Todos os repositórios</a></sub>
+<sub>Construindo em público desde 2025 · <a href="https://github.com/Ryanabcraft?tab=repositories">Todos os repositórios</a></sub>
 
 </div>
